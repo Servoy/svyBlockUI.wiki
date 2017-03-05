@@ -31,7 +31,7 @@ The service has the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [show](#show) | message:String | | Blocks the UI, optionally showing the given message |
 | [stop](#stop) | | | Stops (hides) all UI blockers |
-| [setMessage](#setMessage) | message:String | | Updates the message shown |
+| [setMessage](#setmessage) | message:String | | Updates the message shown |
 
 ## show
 
@@ -45,7 +45,7 @@ Blocks the UI, optionally showing the given message.
 
 **Returns** void
 
-## stops
+## stop
 
 Stops (hides) all UI blockers.
 
