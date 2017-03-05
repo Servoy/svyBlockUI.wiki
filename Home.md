@@ -3,23 +3,10 @@ Welcome to the svyBlockUI wiki!
 # Introduction
 svyBlockUI is a simple service to block the UI either with a message and/or a spinner. The service can be used to let the user know that a certain operation may take a while for example.
 
+The UI is blocked by an overlay that prevents the user from clicking anywhere in the background while the UI is blocked.
 
+![Screenshot](images/image_01.png)
 
-#Toastr
-Read more about the Toastr notifications at https://github.com/CodeSeven/toastr.
-
-```javascript
-var options = {
-  "closeButton": false,
-  "newestOnTop": false,
-  "positionClass": "toast-top-full-width",
-  "showDuration": "300",
-  "hideDuration": "1000",
-  "hideEasing": "linear",
-  "showMethod": "fadeIn",
-  "hideMethod": "fadeOut",
-  "progressBar": false
-}
-
-plugins.webnotificationsToastr.info("This is my first notification", "Hello Toastr", options);
-```
+Table of contents
+* [svyBlockUI properties](#svyblockui-properties)
+* [svyBlockUI API](#svyblockui-api)
