@@ -5,7 +5,7 @@ svyBlockUI is a simple service to block the UI either with a message and/or a sp
 
 The UI is blocked by an overlay that prevents the user from clicking anywhere in the background while the UI is blocked.
 
-![Screenshot](images/image_01.png)
+![Screenshot](https://github.com/Servoy/svyBlockUI/wiki/images/image_01.png)
 
 Table of contents
 * [svyBlockUI properties](#svyblockui-properties)
