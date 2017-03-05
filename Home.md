@@ -29,6 +29,38 @@ The service has the following properties:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [show](#show) | message:String | | Adds an add-on text to the component. |
-| [stop](#stop) | | | Adds an add-on button to the component. |
-| [setMessage](#setMessage) | message:String | | Removes all buttons from the component. |
+| [show](#show) | message:String | | Blocks the UI, optionally showing the given message |
+| [stop](#stop) | | | Stops (hides) all UI blockers |
+| [setMessage](#setMessage) | message:String | | Updates the message shown |
+
+## show
+
+Blocks the UI, optionally showing the given message.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | message | The message to show; when null, no message will be shown. | Optional |
+
+**Returns** void
+
+## stops
+
+Stops (hides) all UI blockers.
+
+**Params** none
+
+**Returns** void
+
+## setMessage
+
+Updates the message shown
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| String | message | The message to show | Required |
+
+**Returns** void
