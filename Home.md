@@ -29,7 +29,7 @@ The service has the following properties:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [show](#show) | message:String | | Blocks the UI, optionally showing the given message |
+| [show](#show) | message:String,delay:Number | | Blocks the UI, optionally showing the given message |
 | [stop](#stop) | | | Stops (hides) all UI blockers |
 | [setMessage](#setmessage) | message:String | | Updates the message shown |
 
@@ -42,6 +42,7 @@ Blocks the UI, optionally showing the given message.
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
 | String | message | The message to show; when null, no message will be shown. | Optional |
+| Number| delay| The wait time before showing the message. Ideal for when an operation may complete quickly, in which case blocking might not show | Optional |
 
 **Returns** void
 
