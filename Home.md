@@ -9,6 +9,9 @@ Here is a screenshot of a blocked UI with message and the "Tree bounce" spinner.
 
 ![Screenshot](https://github.com/Servoy/svyBlockUI/wiki/images/image_01.png)
 
+# svyBlockUI in NGClient2
+In NGClient2 , we use a different library for svyBlockUI implementation (https://github.com/kuuurt13/ng-block-ui). The styling of the new component is different than NGClient1, the UI customizations are currently not available currently in NGClient2 as those should be done via CSS. The classes to use are: block-ui-wrapper (all overlay), loader (child class for spinner implementation) and message (child class for message).
+
 Table of contents
 * [svyBlockUI properties](#svyblockui-properties)
 * [svyBlockUI API](#svyblockui-api)
